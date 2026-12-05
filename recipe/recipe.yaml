@@ -20,9 +20,10 @@ source:
     - 0001-Allow-to-use-bessel-and-complex-functions-without-un.patch
     - 0002-heades-add-full-name-winrt.patch
     - 0003-use-pthread_compat.h-in-sched.h.patch
+    - 0004-Fix-stack-guard-initialization.patch
 
 build:
-  number: 11
+  number: 12
 
 outputs:
   - staging:
