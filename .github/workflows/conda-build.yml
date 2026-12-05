@@ -21,7 +21,7 @@ jobs:
         run: |
           set -euo pipefail
           # Isolate the backport using the bootstrap compiler from broken build 11.
-          sed -i 's/- gcc_bootstrap_win-64$/- gcc_bootstrap_win-64 16.1.0 h7b59ef7_1/' recipe/recipe.yaml
+          sed -i 's/- gcc_bootstrap_win-64$/- gcc_bootstrap_win-64 ==16.1.0 h7b59ef7_1/' recipe/recipe.yaml
           # This runner builds artifacts only. There are no publication credentials.
           pixi exec --spec rattler-build=0.81.0 rattler-build build \
             --recipe recipe \
