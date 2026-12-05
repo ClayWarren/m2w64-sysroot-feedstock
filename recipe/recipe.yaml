@@ -278,6 +278,15 @@ outputs:
             not_exists:
               - x86_64-w64-mingw32/sysroot/usr/lib/lib*pthread*.a
               - Library/x86_64-w64-mingw32/sysroot/usr/lib/lib*pthread*.a
+      - script:
+          - python check-stack-guard.py
+        files:
+          recipe:
+            - check-stack-guard.py
+        requirements:
+          run:
+            - python
+            - llvm-tools
     about:
       license: ZPL-2.1
       license_file: COPYING
